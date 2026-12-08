@@ -13,7 +13,7 @@ informações fictícias de pacientes que sofreram AVC.
 - Python
 - Django
 - Django REST Framework
-- SQLite
+- PostgreSQL
 - Git e GitHub
 
 ## Funcionalidades
@@ -28,3 +28,7 @@ informações fictícias de pacientes que sofreram AVC.
 ## Desenvolvedor
 
 Desenvolvimento individual.
+
+##URL pública
+
+https://fonoavc.onrender.com/api/](https://fonoavc.onrender.com/api/
