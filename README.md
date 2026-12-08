@@ -31,4 +31,4 @@ Desenvolvimento individual.
 
 ##URL pública
 
-https://fonoavc.onrender.com/api/](https://fonoavc.onrender.com/api/
+https://fonoavc.onrender.com/api/?format=api
